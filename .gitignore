@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+.next/
+out/
+
+# env files
+.env
+.env.local
+.env.*.local
+
+# testing & coverage
+coverage/
+.nyc_output/
+
+# logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# Claude Code: never commit these
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+
+# Claude Code: do commit these (no entry needed; here for reference)
+# - CLAUDE.md
+# - .claude/settings.json
+# - .claude/agents/
+# - .claude/skills/
+# - .claude/rules/
+# - .claude/hooks/
